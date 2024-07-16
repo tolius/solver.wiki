@@ -11,9 +11,9 @@ The main differences from Mark Watkins's solver:
 
 # Preparing to run
 * Download the latest release of the solver from [here](https://github.com/tolius/solver/releases).
-* Unzip the downloaded archive to some folder where the programme will have rights to create and write files. It is recommended that the path to this folder should not contain any non-standard characters like ö, ß, §, etc.
+* Unzip the downloaded archive to some folder where the programme will have rights to create and write files. It is recommended that the path to this folder should not contain any non-standard characters like ö, ß, —, §, etc.
 * Download the tablebase, unpack and place all 714 files in the existing **EGTB** subfolder. Without this, the programme will also work, but its performance will deteriorate many times over.
-* If you plan to solve an opening that already has a Watkins-format solution, it is recommended to download the corresponding solution file and unpack it into the existing **Watkins** subfolder. For example, for solving 1.e3 b6 you will need the file [e3wins.rev4.bz2](https://magma.maths.usyd.edu.au/~watkins/LOSING_CHESS/e3wins.rev4.bz2), which after unpacking will be called e3wins.rev4. Other solution files by Mark Watkins and Klaas Steenhuis can be downloaded [here](https://magma.maths.usyd.edu.au/~watkins/LOSING_CHESS/)
+* If you plan to solve an opening that already has a Watkins-format solution, it is recommended to download the corresponding solution file and unpack it into the existing **Watkins** subfolder. For example, for solving 1.e3 b6 you will need the file [e3wins.rev4.bz2](https://magma.maths.usyd.edu.au/~watkins/LOSING_CHESS/e3wins.rev4.bz2), which after unpacking will be called e3wins.rev4. Other solution files by Mark Watkins and Klaas Steenhuis can be downloaded [here](https://magma.maths.usyd.edu.au/~watkins/LOSING_CHESS/).
 * To launch the application, run the **solver.exe** file for Windows or **solver** for Linux. In Windows, you may need to give the system defender/antivirus permissions to run it. On Linux, you may need to set the appropriate permissions to run the solver and engine in the **engines** subfolder.
 
 ![img01](https://github.com/user-attachments/assets/f8c91d3f-ba34-4839-aa60-1ce53e8d2241)
